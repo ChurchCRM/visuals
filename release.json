@@ -1,0 +1,24 @@
+{
+  "release": "7.9.0",
+  "runId": 46840023910,
+  "commit": "e0747eaeee093e754c4af2a049255edee752d6d9",
+  "publishedAt": "2026-12-02T09:52:24Z",
+  "entries": 1057,
+  "locales": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "pt",
+    "ru",
+    "zh"
+  ],
+  "devices": [
+    "desktop",
+    "mobile",
+    "recordings",
+    "setup",
+    "tablet"
+  ]
+}
